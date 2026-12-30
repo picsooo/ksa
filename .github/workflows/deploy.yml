@@ -3,6 +3,7 @@ name: Deploiement FTP
 on:
   push:
     branches: [main]
+    paths-ignore: ['.github/workflows/diag.yml']
   workflow_dispatch:
 
 jobs:
